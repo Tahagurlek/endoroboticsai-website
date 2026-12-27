@@ -316,29 +316,29 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 
 .hero{position:relative;overflow:hidden}
 .hero .wrap{position:relative;z-index:1}
-.motif{position:absolute;z-index:0;pointer-events:none;left:60%;top:47%;height:185%;width:auto;transform:translate(-50%,-50%)}
+.motif{position:absolute;z-index:0;pointer-events:none;left:60%;top:47%;height:185%;width:auto;transform:translate(-50%,-50%);opacity:0;animation:fadein .2s linear .85s forwards}
 .hero-phones .phone{z-index:1}
-.motif path{fill:none;stroke-width:1.7;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s cubic-bezier(.55,.1,.25,1) .4s forwards}
+.motif path{fill:none;stroke-width:.9;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;animation:draw 2.8s cubic-bezier(.55,.1,.25,1) .8s forwards}
 .motif .m-body,.motif .m-oval{stroke:#4EC4C8}
-.motif .m-oval{animation-delay:.9s}
-.motif .m-dee{stroke:#112033;stroke-opacity:.35;animation-delay:1.3s}
-.motif .m-dot{fill:#F25162;stroke:none;opacity:0;transform-origin:center;transform-box:fill-box;transform:scale(.2);animation:pop .5s ease-out 2.9s forwards}
+.motif .m-oval{animation-delay:1.3s}
+.motif .m-dee{stroke:#112033;stroke-opacity:.35;animation-delay:1.7s}
+.motif .m-dot{fill:#F25162;stroke:none;opacity:0;transform-origin:center;transform-box:fill-box;transform:scale(.2);animation:pop .5s ease-out 3.4s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes pop{to{opacity:1;transform:scale(1)}}
 
 @media (prefers-reduced-motion:reduce){.motif path{animation:none;stroke-dashoffset:0}.motif .m-dot{animation:none;opacity:1;transform:none}}
 
-.motif .flow{stroke-width:2.6;stroke-linecap:round;stroke-dashoffset:0;opacity:0;animation:flow 14s linear 3.2s infinite,fadein 1.2s ease 3.2s forwards}
+.motif .flow{stroke-width:1.35;stroke-linecap:round;stroke-dashoffset:0;opacity:0;animation:flow 30s linear 3.8s infinite,fadein 1.5s ease 3.8s forwards}
 .motif .f1{stroke:#2FB3B8;stroke-dasharray:.035 .465}
-.motif .f2{stroke:#F25162;stroke-dasharray:.012 .988;stroke-width:3;animation-duration:22s,1.2s;animation-direction:reverse,normal}
-.motif .f3{stroke:#2FB3B8;stroke-dasharray:.08 .92;animation-duration:9s,1.2s}
-.motif .f4{stroke:#112033;stroke-opacity:.5;stroke-dasharray:.06 .94;animation-duration:12s,1.2s;animation-direction:reverse,normal}
-.motif .m-dot{animation:pop .5s ease-out 2.9s forwards,beat 3.2s ease-in-out 3.6s infinite}
+.motif .f2{stroke:#F25162;stroke-dasharray:.012 .988;stroke-width:1.55;animation-duration:46s,1.5s;animation-direction:reverse,normal}
+.motif .f3{stroke:#2FB3B8;stroke-dasharray:.08 .92;animation-duration:20s,1.5s}
+.motif .f4{stroke:#112033;stroke-opacity:.5;stroke-dasharray:.06 .94;animation-duration:26s,1.5s;animation-direction:reverse,normal}
+.motif .m-dot{animation:pop .5s ease-out 3.4s forwards,beat 4.8s ease-in-out 4s infinite}
 @keyframes flow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes fadein{to{opacity:1}}
 @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
 .hero.off .motif *{animation-play-state:paused!important}
-@media (prefers-reduced-motion:reduce){.motif .flow{display:none}}
+@media (prefers-reduced-motion:reduce){.motif .flow{display:none}.motif{opacity:1;animation:none}}
 </style>
 </head>
 <body>
