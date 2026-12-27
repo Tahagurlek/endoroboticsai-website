@@ -228,6 +228,91 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   .rv{opacity:1;transform:none;transition:none}
   .viewer img,.rail,.phone{transition:none}
 }
+
+/* ===== v3 ===== */
+.hero h1{margin-top:4px}
+.facts-grid{grid-template-columns:repeat(3,1fr)}
+.fact{padding:22px 10px;border-bottom:0!important;border-right:1px solid var(--line)!important}
+.fact:last-child{border-right:0!important}
+.fact span{font-size:12px}
+@media (min-width:760px){.fact{padding:30px 24px}.fact span{font-size:13px}}
+
+.tour{overflow:hidden}
+.tour-head{display:flex;flex-direction:column;gap:6px}
+.tour-head .head{margin-bottom:10px}
+.seg{margin-bottom:28px;align-self:flex-start}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;
+  padding:6px max(var(--gut),calc((100vw - 1140px)/2 + var(--gut))) 34px;scroll-padding:0 max(var(--gut),calc((100vw - 1140px)/2 + var(--gut)));transition:opacity .25s ease;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.strip.fade{opacity:0}
+.strip.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.shot{flex:0 0 min(64vw,230px);scroll-snap-align:start;margin:0;user-select:none}
+.shot .frame{border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(17,32,51,.14);transition:transform .35s ease,box-shadow .35s ease}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;pointer-events:none}
+.strip[data-set=hasta] .frame{aspect-ratio:292/620}
+.strip[data-set=hekim] .frame{aspect-ratio:250/429}
+.shot:hover .frame{transform:translateY(-6px);box-shadow:0 22px 44px rgba(17,32,51,.2)}
+.shot figcaption{margin-top:16px;padding-right:6px}
+.shot figcaption b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.2}
+.shot figcaption span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px;line-height:1.5}
+.strip-ctl{display:flex;align-items:center;gap:20px;transition:opacity .2s}
+.strip-ctl.idle{display:none}
+.strip.static{cursor:default}
+.track{flex:1;height:2px;background:var(--line);position:relative;border-radius:2px}
+.track i{position:absolute;left:0;top:0;height:100%;background:var(--ink);border-radius:2px;width:20%;transition:transform .15s linear}
+.arrows{display:none;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;font-size:18px;cursor:pointer;color:var(--ink);transition:background .2s,color .2s,opacity .2s}
+.arrows button:hover{background:var(--ink);color:#fff}
+.arrows button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
+@media (min-width:760px){.arrows{display:flex}.shot{flex-basis:250px}.tour-head{flex-direction:row;justify-content:space-between;align-items:flex-end}.seg{align-self:auto;margin-bottom:36px}}
+
+.duo{display:grid;gap:18px}
+.panel{border-radius:14px;padding:24px 20px}
+.panel h3{font-size:24px;margin-bottom:10px}
+.p-hasta{background:var(--card);border:1px solid var(--line)}
+.p-hekim{background:var(--ink);color:#fff}
+.p-hekim h3{color:#fff}
+.item{display:grid;gap:10px;padding:16px 0;border-top:1px solid var(--line)}
+.p-hekim .item{border-color:rgba(255,255,255,.14)}
+.it b{display:block;font-weight:600;font-size:15px}
+.it span{display:block;font-size:13px;color:var(--muted)}
+.p-hekim .it span{color:#9AA6B6}
+.viz{display:flex;align-items:center;gap:12px}
+.viz small{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.p-hekim .viz small{color:#C9D2DD}
+.bar{width:150px;height:8px;border-radius:8px;background:var(--paper-2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--turq);border-radius:8px;transition:width 1.2s cubic-bezier(.2,.7,.2,1) .2s}
+.in .bar i{width:var(--v)}
+.pain{display:flex;gap:4px}
+.pain i{width:10px;height:18px;border-radius:3px;background:var(--paper-2)}
+.pain i:nth-child(-n+4){background:#BFE9EA}
+.pain i.on{background:var(--turq);transform:scaleY(1.25)}
+.urine{display:flex;gap:6px}
+.urine i{width:22px;height:22px;border-radius:50%;background:var(--c);border:1px solid rgba(17,32,51,.12)}
+.urine i.on{outline:2px solid var(--ink);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--paper-2);color:var(--ink)}
+.chips .ok{background:var(--teal-soft);color:var(--teal)}
+.p-hekim .chips span{background:rgba(255,255,255,.1);color:#fff}
+.p-hekim .chips .crit{background:var(--clay);color:#fff}
+.p-hekim .chips .high{background:#F3C063;color:#3A2A07}
+.p-hekim .chips .stab{background:var(--turq);color:var(--ink)}
+.mono{font-family:var(--mono)}
+.ring{width:44px;height:44px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke:rgba(255,255,255,.14);stroke-width:5}
+.ring .val{stroke:var(--turq);stroke-linecap:round;stroke-dasharray:113.1;stroke-dashoffset:113.1;transition:stroke-dashoffset 1.3s cubic-bezier(.2,.7,.2,1) .3s}
+.in .ring .val{stroke-dashoffset:var(--o)}
+.extras{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:22px;border-top:1px solid var(--line)}
+.extras li{padding:16px 14px 16px 0;font-size:14px;color:var(--ink-2);border-bottom:1px solid var(--line);line-height:1.45}
+.extras b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;color:var(--ink);margin-bottom:2px}
+@media (min-width:760px){
+  .duo{grid-template-columns:1fr 1fr}
+  .panel{padding:32px 30px}
+  .item{grid-template-columns:1fr auto;align-items:center;gap:16px}
+  .extras{grid-template-columns:repeat(4,1fr)}
+  .extras li{border-bottom:0;padding:20px 20px 4px 0}
+}
+@media (prefers-reduced-motion:reduce){.bar i,.ring .val,.strip,.shot .frame{transition:none}.strip{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -255,10 +340,9 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="label">Endo-Track AI · Web ve Android</span>
       <h1>Üriner sistem taş hastalığında <em>dijital dönem</em></h1>
-      <p class="lead">Endo-Track AI, böbrek ve üreter taşı olan hastaları hekimleriyle aynı uygulamada buluşturur. Hasta su, ağrı, idrar ve ateş kayıtlarını telefonundan girer. Hekim bu kayıtları kendi panelinde görür ve dikkat isteyen hastayı listenin başında bulur.</p>
-      <p class="aim">Amacımız gereksiz hastane başvurularını azaltmak ve kontrole gelmesi gereken hastayı zamanında görmek.</p>
+      <p class="lead">Endo-Track AI, böbrek ve üreter taşı hastalarını hekimleriyle tek bir platformda buluşturur. Hasta sıvı tüketimini, ağrısını, idrar ve ateş bilgilerini telefonundan kaydeder. Hekim tüm hastalarını kendi panelinden izler ve müdahale gerektiren hastayı hemen fark eder.</p>
+      <p class="aim">Hedefimiz gereksiz hastane başvurularını azaltmak ve kontrole gelmesi gereken hastanın gecikmeden görülmesini sağlamak.</p>
       <div class="btns">
         <a class="btn btn-solid" href="#uygulama">Uygulamayı inceleyin</a>
         <a class="btn btn-line" href="#iletisim">Bize ulaşın</a>
@@ -267,44 +351,40 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
     <div class="hero-phones" aria-hidden="true">
       <div class="phone p1" data-speed="-0.04"><img src="images/hasta-1.jpg" alt=""></div>
       <div class="phone p2" data-speed="0.05"><img src="images/hekim-1.jpg" alt=""></div>
-      <span class="tag t1">Hasta uygulaması</span>
-      <span class="tag t2">Hekim paneli</span>
     </div>
   </div>
 </section>
 
 <div class="facts">
   <div class="wrap facts-grid">
-    <div class="fact rv"><b data-count="11" data-prefix="%">%11</b><span>Türkiye'de üriner sistem taş hastalığı sıklığı</span></div>
-    <div class="fact rv"><b data-count="26" data-prefix="%">%26</b><span>Beş yıl içinde taşın tekrarlama oranı</span></div>
-    <div class="fact rv"><b data-count="99">99</b><span>Pilot çalışmada takip edilen hasta</span></div>
-    <div class="fact rv"><b>2</b><span>Arayüz: hasta uygulaması ve hekim paneli</span></div>
+    <div class="fact rv"><b data-count="11" data-prefix="%">%11</b><span>Türkiye'de üriner sistem taş hastalığının görülme sıklığı</span></div>
+    <div class="fact rv"><b data-count="26" data-prefix="%">%26</b><span>Taşın beş yıl içinde tekrarlama oranı</span></div>
+    <div class="fact rv"><b data-count="99">99</b><span>Pilot çalışmada takip edilen hasta sayısı</span></div>
   </div>
 </div>
 
 <section class="block" id="nasil">
   <div class="wrap">
     <div class="head rv">
-      <span class="label">Nasıl işliyor</span>
-      <h2>Kayıttan hekim notuna</h2>
-      <p>Bugün bu takibin önemli kısmı telefonla ya da mesajlaşma uygulamalarıyla yürüyor ve gelen bilgi bir yerde toplanmıyor. Endo-Track AI aynı bilgiyi düzenli formlarla topluyor.</p>
+      <h2>Üç adımda düzenli takip</h2>
+      <p>Taş hastalarının takibi bugün çoğunlukla telefon görüşmeleri ve mesajlaşma uygulamaları üzerinden yürüyor, bilgiler dağınık kalıyor. Endo-Track AI bu süreci tek bir düzende topluyor.</p>
     </div>
     <div class="steps-wrap" style="position:relative">
     <ol class="steps" id="steps">
       <li class="step rv" data-n="1">
         <span class="who">Hekim</span>
         <h3>Hastayı sisteme ekler</h3>
-        <p>Taşın yönü, boyutu, lokalizasyonu, hidronefroz derecesi ve stent bilgisi girilir. Sistem hastaya özel bir ilk giriş kodu oluşturur.</p>
+        <p>Taşın boyutu, yeri, hidronefroz derecesi ve stent bilgisi kaydedilir. Hastaya özel giriş kodu otomatik olarak oluşturulur.</p>
       </li>
       <li class="step rv" data-n="2">
         <span class="who">Hasta</span>
-        <h3>Her gün birkaç kayıt girer</h3>
-        <p>İçtiği sıvıyı (su, çay, pet şişe), 0 ile 10 arasında ağrısını, idrar miktarını ve rengini, ateşini ve aldığı ilaçları işaretler. Günlük su hedefi ve kaçırılmayan günler ekranda görünür.</p>
+        <h3>Günlük kayıtlarını girer</h3>
+        <p>Sıvı tüketimi, ağrı düzeyi, idrar miktarı ve rengi, ateş ve ilaç kullanımı birkaç dokunuşla kaydedilir. Günlük su hedefi ve ilerleme ekranda takip edilir.</p>
       </li>
       <li class="step rv" data-n="3">
         <span class="who">Hekim</span>
-        <h3>Kimin bakılması gerektiğini görür</h3>
-        <p>Uyarılar ekranı hastaları kritik ve yüksek riskli olarak ayırır, son verinin ne zaman geldiğini gösterir. Hekim hasta detayından not yazar, hastaya mesaj gönderir ya da PDF rapor alır.</p>
+        <h3>Öncelikli hastayı görür</h3>
+        <p>Sistem hastaları kritik ve yüksek riskli olarak sınıflandırır. Hekim hasta detayından not ekler, hastaya mesaj gönderir veya PDF rapor alır.</p>
       </li>
     </ol>
     <span class="rail" id="rail"></span>
@@ -313,23 +393,22 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 </section>
 
 <section class="block tour" id="uygulama">
-  <div class="wrap">
+  <div class="wrap tour-head">
     <div class="head rv">
-      <span class="label">Uygulama</span>
-      <h2>Ekranları tek tek gezin</h2>
-      <p>Aşağıdaki ekranlar uygulamanın şu anki sürümünden. Örnek hasta verisi kullanılmıştır.</p>
+      <h2>Hasta ve hekim için ayrı arayüzler</h2>
+      <p>Aynı veri, iki farklı ihtiyaca göre düzenlenmiş iki uygulamada.</p>
     </div>
-    <div class="seg" role="tablist" aria-label="Arayüz seçimi">
-      <button role="tab" aria-selected="true" data-set="hasta">Hasta</button>
-      <button role="tab" aria-selected="false" data-set="hekim">Hekim</button>
+    <div class="seg rv" role="tablist" aria-label="Arayüz seçimi">
+      <button role="tab" aria-selected="true" data-set="hasta">Hasta uygulaması</button>
+      <button role="tab" aria-selected="false" data-set="hekim">Hekim paneli</button>
     </div>
-    <div class="tour-grid">
-      <ul class="screens" id="screens"></ul>
-      <div class="viewer">
-        <div class="frame"><img id="shot" src="images/hasta-1.jpg" alt="Hasta ana sayfası"></div>
-        <div class="cap" id="cap">Hasta · Ana sayfa</div>
-        <p id="desc"></p>
-      </div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Uygulama ekranları"></div>
+  <div class="wrap strip-ctl">
+    <div class="track"><i id="thumb"></i></div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="Önceki ekran">&#8592;</button>
+      <button type="button" id="next" aria-label="Sonraki ekran">&#8594;</button>
     </div>
   </div>
 </section>
@@ -337,29 +416,63 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 <section class="block" id="ozellikler">
   <div class="wrap">
     <div class="head rv">
-      <span class="label">Neler kaydediliyor</span>
-      <h2>Takipte kullanılan veriler</h2>
+      <h2>Taş takibi için tasarlandı</h2>
+      <p>Genel amaçlı sağlık uygulamalarının aksine, Endo-Track AI taş hastalığında önemli olan verilere odaklanır.</p>
     </div>
-    <dl class="spec rv">
-      <div class="spec-row"><dt>Sıvı alımı</dt><dd>Su, çay ve pet şişe olarak ayrı girilir. Günlük hedef (örnekte 2500 ml) gün sonunda sıfırlanır.</dd></div>
-      <div class="spec-row"><dt>Ağrı</dt><dd>0 ile 10 arasında ölçek. Hasta ağrısı değiştiğinde yeniden bildirebilir.</dd></div>
-      <div class="spec-row"><dt>İdrar</dt><dd>Miktar (ml) ve beş tonlu renk seçimi.</dd></div>
-      <div class="spec-row"><dt>Ateş ve ilaç</dt><dd>Vücut sıcaklığı ve reçetedeki ilaçların alınıp alınmadığı.</dd></div>
-      <div class="spec-row"><dt>Taş bilgisi</dt><dd>Boyut, taraf, lokalizasyon, hidronefroz ve stent. Uygulama bu bilgilere göre taşın kendiliğinden düşme olasılığı için bir tahmin gösterir.</dd></div>
-      <div class="spec-row"><dt>Grafikler</dt><dd>Su ve ağrı verisi 7 gün, 30 gün ve 3 ay aralığında; haftalık ortalamalarla.</dd></div>
-      <div class="spec-row"><dt>Acil durum</dt><dd>Her ekranda 112'yi arama düğmesi ve en yakın sağlık kuruluşuna yol tarifi.</dd></div>
-      <div class="spec-row"><dt>Raporlama</dt><dd>Hekim, tek hasta için PDF, tüm hastalar için Excel çıktısı alabilir.</dd></div>
-      <div class="spec-row"><dt>Veri güvenliği</dt><dd>KVKK'ya uygun saklama, güvenli giriş ve sunucu tarafında doğrulama.</dd></div>
-    </dl>
+    <div class="duo">
+      <div class="panel p-hasta rv">
+        <h3>Hasta her gün kaydeder</h3>
+        <div class="item">
+          <div class="it"><b>Sıvı tüketimi</b><span>Su, çay ve pet şişe ayrı ayrı</span></div>
+          <div class="viz"><div class="bar"><i style="--v:74%"></i></div><small>1850 / 2500 ml</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Ağrı düzeyi</b><span>0 ile 10 arası ölçek</span></div>
+          <div class="viz"><div class="pain"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Hafif ağrı · 3</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>İdrar</b><span>Miktar ve renk</span></div>
+          <div class="viz"><div class="urine"><i style="--c:#FBF5E3"></i><i style="--c:#F7E7A6" class="on"></i><i style="--c:#F2D267"></i><i style="--c:#E9A93A"></i><i style="--c:#8A4F2A"></i></div><small>300 ml</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Ateş ve ilaç</b><span>Vücut sıcaklığı, ilaç kullanımı</span></div>
+          <div class="viz"><div class="chips"><span>36,8 °C</span><span class="ok">Tamsulosin ✓</span></div></div>
+        </div>
+      </div>
+      <div class="panel p-hekim rv">
+        <h3>Hekim tek ekranda izler</h3>
+        <div class="item">
+          <div class="it"><b>Risk sınıflandırması</b><span>Öncelikli hastalar listenin başında</span></div>
+          <div class="viz"><div class="chips"><span class="crit">Kritik</span><span class="high">Yüksek risk</span><span class="stab">Stabil</span></div></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Taş bilgileri</b><span>Boyut, yer, hidronefroz, stent</span></div>
+          <div class="viz"><small class="mono">8 mm · sağ alt kaliks · H1</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Kendiliğinden düşme tahmini</b><span>Taşın özelliklerine göre hesaplanır</span></div>
+          <div class="viz ring-viz"><svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="val" cx="22" cy="22" r="18" style="--o:43"/></svg><small>~%62</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Raporlama</b><span>Tek hasta veya tüm hastalar</span></div>
+          <div class="viz"><div class="chips"><span>PDF</span><span>Excel</span></div></div>
+        </div>
+      </div>
+    </div>
+    <ul class="extras rv">
+      <li><b>112</b> Her ekranda tek dokunuşla acil arama</li>
+      <li><b>Yol tarifi</b> En yakın sağlık kuruluşuna yönlendirme</li>
+      <li><b>Grafikler</b> 7 günlük, 30 günlük ve 3 aylık seyir</li>
+      <li><b>KVKK</b> Uyumlu ve güvenli veri altyapısı</li>
+    </ul>
   </div>
 </section>
 
 <section class="block" id="ekip" style="background:var(--card);border-top:1px solid var(--line)">
   <div class="wrap">
     <div class="head rv">
-      <span class="label">Ekip</span>
       <h2>Ekibimiz</h2>
-      <p>Şirketin üç kurucu ortağı hekim. Yazılımı iki geliştirici arkadaşımızla birlikte yazıyoruz.</p>
+      <p>Üroloji alanındaki klinik deneyimi yazılım geliştirmeyle bir araya getiren bir ekibiz.</p>
     </div>
 
     <p class="team-sub">Kurucu ortaklar</p>
@@ -369,25 +482,25 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
         <h3>Prof. Dr. Tzevat Tefik</h3>
         <div class="where">İstanbul Tıp Fakültesi, Üroloji Anabilim Dalı</div>
         <span class="role">Bilimsel lider</span>
-        <p>Ürolojik taş hastalıkları, endoüroloji ve minimal invaziv cerrahi alanlarında çalışan akademisyen hekim. Projede klinik doğruluk, bilimsel danışmanlık ve validasyon süreçlerini yürütüyor.</p>
+        <p>Ürolojik taş hastalıkları, endoüroloji ve minimal invaziv cerrahi alanlarında deneyimli bir akademisyen. Projenin bilimsel danışmanlığını, klinik doğruluğunu ve validasyon süreçlerini yönetiyor.</p>
       </article>
       <article class="person rv">
         <img src="images/rifat.jpg" alt="Uzm. Dr. Rıfat Burak Ergül" loading="lazy">
         <h3>Uzm. Dr. Rıfat Burak Ergül</h3>
         <div class="where">Üroloji uzmanı, Muş Devlet Hastanesi</div>
         <span class="role">Klinik koordinasyon</span>
-        <p>Hasta takibi, pilot uygulamalar ve ürünün sahaya uyarlanmasında görev alıyor. Hekimin ve hastanın ihtiyaç duyduğu şeyin ürüne doğru aktarılmasıyla ilgileniyor.</p>
+        <p>Hasta takibi, pilot uygulamaların yürütülmesi ve ürünün klinik pratiğe uyarlanmasından sorumlu. Hekim ve hasta ihtiyaçlarının ürüne doğru yansımasını sağlıyor.</p>
       </article>
       <article class="person rv">
         <img src="images/ismail.jpg" alt="Dr. İsmail Taha Gürlek" loading="lazy">
         <h3>Dr. İsmail Taha Gürlek</h3>
         <div class="where">Pratisyen hekim, Demre Devlet Hastanesi</div>
         <span class="role">İş geliştirme</span>
-        <p>Hekimliği dijital sağlık ve veri analiziyle birleştiriyor. İş geliştirme, proje koordinasyonu, veri analizi ve ürün stratejisinden sorumlu.</p>
+        <p>Hekimlik deneyimini dijital sağlık ve veri analiziyle birleştiriyor. İş geliştirme, proje koordinasyonu ve ürün stratejisini yönetiyor.</p>
       </article>
     </div>
 
-    <p class="team-sub">Yazılım</p>
+    <p class="team-sub">Yazılım ekibi</p>
     <div class="devs">
       <div class="dev rv">
         <img src="images/sercan.jpg" alt="Sercan Öztürk" loading="lazy">
@@ -398,7 +511,7 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
         <div><h3>Kenan Akınay</h3><span class="role">Full-stack geliştirici</span></div>
       </div>
     </div>
-    <p class="devs-note rv">Mobil ve web arayüzlerini, veritabanını ve sunucu tarafını birlikte geliştiriyorlar. İşi sabit rollere bölmek yerine o haftanın ihtiyacına göre paylaşıyorlar.</p>
+    <p class="devs-note rv">Endo-Track AI'ın Android ve web uygulamaları, sunucu altyapısı ve veritabanı yazılım ekibimiz tarafından uçtan uca geliştiriliyor.</p>
   </div>
 </section>
 
@@ -406,14 +519,12 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   <div class="wrap contact-grid">
     <div>
       <div class="head rv">
-        <span class="label">İletişim</span>
         <h2>Görüşelim</h2>
-        <p>Kliniğinizde ya da hastanenizde Endo-Track AI'ı kullanmak, ürünü görmek veya bir sorunuzu sormak için yazın. Genellikle birkaç iş günü içinde dönüyoruz.</p>
+        <p>Endo-Track AI'ı kliniğinizde veya hastanenizde kullanmak, ürünü yakından görmek ya da sorularınızı iletmek için bize yazın. En kısa sürede dönüş yapıyoruz.</p>
       </div>
       <ul class="info rv">
         <li><small>E-posta</small><a href="mailto:info@endoroboticsai.com">info@endoroboticsai.com</a></li>
         <li><small>Adres</small>Üniversite Mah. Sarıgül Sk. No: 37/1 İç Kapı No: 28, Avcılar / İstanbul</li>
-        <li><small>Şirket</small>Endorobotics AI Sağlık Teknolojileri A.Ş.</li>
       </ul>
     </div>
     <form id="form" class="rv">
@@ -422,7 +533,7 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
       <label>E-posta<input type="email" name="email" required autocomplete="email"></label>
       <label>Mesajınız<textarea name="mesaj" required></textarea></label>
       <button type="submit">Gönder</button>
-      <p id="ok" role="status">Mesajınız bize ulaştı. Teşekkürler.</p>
+      <p id="ok" role="status">Mesajınız bize ulaştı, teşekkür ederiz.</p>
     </form>
   </div>
 </section>
@@ -490,60 +601,62 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   window.addEventListener('scroll', function(){ if(!ticking){ requestAnimationFrame(onScroll); ticking = true; } }, {passive:true});
   onScroll();
 
-  // tour
+  // gallery
   var data = {
     hasta: [
-      ['Ana sayfa','Günün özeti, su serisi, hekimden gelen son mesaj ve taşa ait bilgiler. Taşın kendiliğinden düşme olasılığı tahmini de burada görünür.','images/hasta-1.jpg'],
-      ['Veri girişi','Sıvı, ağrı, idrar, ateş ve ilaç kaydı tek ekranda. Gün içindeki kayıtlar altta listelenir.','images/hasta-2.jpg'],
-      ['Grafikler','Son 7 gün, 30 gün ya da 3 ayın su ve ağrı grafiği, haftalık ortalamalarla.','images/hasta-3.jpg'],
-      ['Profil','Şifre değiştirme ve en yakın sağlık kuruluşuna yol tarifi.','images/hasta-4.jpg']
+      ['Ana sayfa','Günün özeti, su serisi, hekim mesajları ve taş bilgileri.','images/hasta-1.jpg'],
+      ['Veri girişi','Sıvı, ağrı, idrar, ateş ve ilaç kaydı tek ekranda.','images/hasta-2.jpg'],
+      ['Grafikler','Su ve ağrı seyri, haftalık ortalamalarla birlikte.','images/hasta-3.jpg'],
+      ['Profil','Hesap ayarları ve en yakın sağlık kuruluşuna yol tarifi.','images/hasta-4.jpg']
     ],
     hekim: [
-      ['Hastalarım','Tüm hastalar; taş boyutu ve hidronefroz derecesiyle. İsim ya da TC ile arama yapılır.','images/hekim-1.jpg'],
-      ['Uyarılar','Kritik ve yüksek riskli hastalar ayrı listede. Son verinin kaç saat önce geldiği yazar.','images/hekim-2.jpg'],
-      ['Yeni hasta','Hasta ve taş bilgileri girilir, hastanın ilk giriş kodu buradan oluşturulur.','images/hekim-3.jpg'],
-      ['Profil','Tüm hastalar için Excel raporu ve uygulama ayarları.','images/hekim-4.jpg'],
-      ['Hasta detayı','Klinik bilgiler, grafikler ve kayıtlar. Hekim not yazar, hastaya mesaj gönderir, PDF rapor alır.','images/hekim-5.jpg']
+      ['Hastalarım','Tüm hastalar taş boyutu ve hidronefroz derecesiyle.','images/hekim-1.jpg'],
+      ['Uyarılar','Kritik ve yüksek riskli hastalar ayrı bir listede.','images/hekim-2.jpg'],
+      ['Yeni hasta','Hasta ve taş bilgileri, ilk giriş kodu.','images/hekim-3.jpg'],
+      ['Profil','Toplu Excel raporu ve uygulama ayarları.','images/hekim-4.jpg'],
+      ['Hasta detayı','Klinik bilgiler, hekim notu, mesaj ve PDF rapor.','images/hekim-5.jpg']
     ]
   };
-  // preload
   Object.keys(data).forEach(function(k){ data[k].forEach(function(d){ var i=new Image(); i.src=d[2]; }); });
-
-  var list = document.getElementById('screens'), shot = document.getElementById('shot'), cap = document.getElementById('cap'), desc = document.getElementById('desc');
-  var current = 'hasta';
-  function show(set, i){
-    var d = data[set][i];
-    list.querySelectorAll('button').forEach(function(b, j){ b.setAttribute('aria-current', j === i); });
-    var label = (set === 'hasta' ? 'Hasta' : 'Hekim') + ' · ' + d[0];
-    desc.textContent = d[1];
-    if (shot.getAttribute('src') === d[2]) return;
-    if (reduce){ shot.src = d[2]; shot.alt = label; cap.textContent = label; return; }
-    shot.classList.add('swap');
-    setTimeout(function(){
-      shot.src = d[2]; shot.alt = label; cap.textContent = label;
-      shot.onload = function(){ shot.classList.remove('swap'); };
-      if (shot.complete) shot.classList.remove('swap');
-    }, 220);
+  var strip = document.getElementById('strip'), thumb = document.getElementById('thumb');
+  var prev = document.getElementById('prev'), next = document.getElementById('next'), ctl = document.querySelector('.strip-ctl');
+  function render(set){
+    strip.dataset.set = set;
+    strip.innerHTML = data[set].map(function(d){
+      return '<figure class="shot"><div class="frame"><img src="'+d[2]+'" alt="'+d[0]+' ekranı" draggable="false"></div><figcaption><b>'+d[0]+'</b><span>'+d[1]+'</span></figcaption></figure>';
+    }).join('');
+    strip.scrollLeft = 0; sync();
   }
-  function build(set){
-    current = set;
-    list.innerHTML = '';
-    data[set].forEach(function(d, i){
-      var li = document.createElement('li'), b = document.createElement('button');
-      b.type = 'button';
-      b.innerHTML = '<span class="n">0' + (i+1) + '</span><strong>' + d[0] + '</strong><span class="d">' + d[1] + '</span>';
-      b.addEventListener('click', function(){ show(set, i); });
-      li.appendChild(b); list.appendChild(li);
-    });
-    show(set, 0);
+  function sync(){
+    var max = strip.scrollWidth - strip.clientWidth;
+    var ratio = strip.clientWidth / strip.scrollWidth;
+    var p = max > 0 ? strip.scrollLeft / max : 0;
+    thumb.style.width = (Math.min(1, ratio) * 100) + '%';
+    thumb.style.transform = 'translateX(' + (p * (1/Math.min(1,ratio) - 1) * 100) + '%)';
+    prev.disabled = strip.scrollLeft < 4; next.disabled = strip.scrollLeft > max - 4;
+    ctl.classList.toggle('idle', max <= 4); strip.classList.toggle('static', max <= 4);
   }
+  strip.addEventListener('scroll', function(){ requestAnimationFrame(sync); }, {passive:true});
+  window.addEventListener('resize', sync);
+  function step(dir){ var c = strip.querySelector('.shot'); if(!c) return; strip.scrollBy({left: dir * (c.offsetWidth + 18), behavior: reduce ? 'auto' : 'smooth'}); }
+  prev.addEventListener('click', function(){ step(-1); });
+  next.addEventListener('click', function(){ step(1); });
+  strip.addEventListener('keydown', function(e){ if(e.key==='ArrowRight'){step(1);e.preventDefault();} if(e.key==='ArrowLeft'){step(-1);e.preventDefault();} });
+  // mouse drag (touch already scrolls natively)
+  var down=false, sx=0, sl=0, moved=false;
+  strip.addEventListener('pointerdown', function(e){ if(e.pointerType!=='mouse') return; down=true; moved=false; sx=e.clientX; sl=strip.scrollLeft; });
+  window.addEventListener('pointermove', function(e){ if(!down) return; var dx=e.clientX-sx; if(Math.abs(dx)>4){ moved=true; strip.classList.add('drag'); } strip.scrollLeft = sl - dx; });
+  window.addEventListener('pointerup', function(){ if(!down) return; down=false; strip.classList.remove('drag'); });
   document.querySelectorAll('.seg button').forEach(function(b){
     b.addEventListener('click', function(){
+      if (b.getAttribute('aria-selected') === 'true') return;
       document.querySelectorAll('.seg button').forEach(function(x){ x.setAttribute('aria-selected', x === b); });
-      build(b.dataset.set);
+      if (reduce){ render(b.dataset.set); return; }
+      strip.classList.add('fade');
+      setTimeout(function(){ render(b.dataset.set); strip.classList.remove('fade'); }, 250);
     });
   });
-  build('hasta');
+  render('hasta');
 
   // form
   var form = document.getElementById('form');
