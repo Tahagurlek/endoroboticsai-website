@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Endorobotics AI Sağlık Teknolojileri A.Ş.</title>
-<meta name="description" content="Endo-Track AI, böbrek ve üreter taşı olan hastaları ve hekimlerini aynı uygulamada buluşturan takip sistemidir. Web ve Android.">
+<meta name="description" content="Üroloji Doktorum, taş ve prostat hastalarını hekimleriyle aynı uygulamada buluşturan takip sistemidir. Endorobotics AI Sağlık Teknolojileri A.Ş.">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="theme-color" content="#112033">
@@ -347,6 +347,36 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   .motif-wrap{top:0;bottom:-300px;left:-120px;right:-120px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 110px);mask-image:linear-gradient(to bottom,transparent 0,#000 110px)}
   .motif-wrap .motif{left:calc(120px + (100% - 240px) * .52);top:calc((100% - 300px) * .55);height:calc((100% - 300px) * 1.5)}
 }
+
+/* ===== v4: modules ===== */
+.strip .frame{aspect-ratio:600/1221}
+.strip[data-set] .frame{aspect-ratio:600/1221}
+.role-tag{display:inline-block;font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:6px}
+.rt-hekim{background:var(--ink);color:#fff}
+.rt-hasta{background:var(--teal-soft);color:var(--teal)}
+.prostate{background:var(--paper-2)}
+.spark{width:150px;height:44px;overflow:visible}
+.spark-line{fill:none;stroke:var(--turq);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.spark circle{fill:var(--clay);opacity:0;transition:opacity .3s ease 1.5s}
+.in .spark-line{stroke-dashoffset:0}
+.in .spark circle{opacity:1}
+.pirads{display:flex;gap:4px}
+.pirads i{width:22px;height:10px;border-radius:3px;background:var(--paper-2)}
+.pirads i:nth-child(-n+4){background:#BFE9EA}
+.pirads i.on{background:var(--clay)}
+.msg{font-size:13px;background:var(--teal-soft);color:var(--ink);padding:8px 12px;border-radius:10px 10px 10px 2px;max-width:240px;line-height:1.4}
+.calc-note{font-size:13px;color:#9AA6B6;margin:-4px 0 18px}
+.calc-in{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.calc-in div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:10px 12px}
+.calc-in small{display:block;font-family:var(--mono);font-size:11px;color:#9AA6B6;text-transform:uppercase;letter-spacing:.04em}
+.calc-in b{font-family:var(--serif);font-weight:500;font-size:24px;color:#fff}
+.calc-in em{font-style:normal;font-family:var(--sans);font-size:12px;color:#9AA6B6}
+.calc-out{display:flex;align-items:center;gap:18px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.ring-viz{position:relative}
+.ring.big{width:92px;height:92px}
+.ring-viz b{position:absolute;inset:0;display:grid;place-content:center;font-family:var(--serif);font-weight:500;font-size:24px;color:#fff}
+.calc-res span{display:block;font-size:14px;color:#C9D2DD;margin-bottom:10px;line-height:1.45}
+@media (prefers-reduced-motion:reduce){.spark-line{transition:none;stroke-dashoffset:0}.spark circle{opacity:1;transition:none}}
 </style>
 </head>
 <body>
@@ -374,8 +404,8 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Üriner sistem taş hastalığında <em>dijital dönem</em></h1>
-      <p class="lead">Endo-Track AI, böbrek ve üreter taşı hastalarını hekimleriyle tek bir platformda buluşturur. Hasta sıvı tüketimini, ağrısını, idrar ve ateş bilgilerini telefonundan kaydeder. Hekim tüm hastalarını kendi panelinden izler ve müdahale gerektiren hastayı hemen fark eder.</p>
+      <h1>Üroloji hasta takibinde <em>dijital dönem</em></h1>
+      <p class="lead">Üroloji Doktorum, taş ve prostat hastalarını hekimleriyle tek bir platformda buluşturur. Taş hastası sıvı tüketimini, ağrısını, idrar ve ateş bilgilerini telefonundan kaydeder. Prostat hastası PSA, MR ve biyopsi sonuçlarını hekimiyle birlikte izler. Hekim tüm hastalarını kendi panelinden takip eder ve müdahale gerektiren hastayı hemen fark eder.</p>
       <p class="aim">Hedefimiz gereksiz hastane başvurularını azaltmak ve kontrole gelmesi gereken hastanın gecikmeden görülmesini sağlamak.</p>
       <div class="btns">
         <a class="btn btn-solid" href="#uygulama">Uygulamayı inceleyin</a>
@@ -384,8 +414,8 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
     </div>
     <div class="hero-phones" aria-hidden="true">
       <div class="motif-wrap"><svg class="motif" viewBox="105 230 362 500" aria-hidden="true"><path class="m-body" pathLength="1" d="M 400.175781 661.261719 C 384.875 697.035156 346.953125 720.898438 305.679688 720.898438 L 304.605469 720.898438 C 301.542969 720.855469 298.441406 720.648438 295.300781 720.277344 C 289.386719 719.574219 286.945312 712.296875 291.121094 708.117188 L 358.699219 640.585938 C 362.417969 636.824219 364.320312 631.941406 364.320312 627.019531 C 364.320312 622.101562 362.417969 617.21875 358.699219 613.457031 C 351.210938 605.972656 339.054688 605.972656 331.570312 613.457031 L 260.148438 684.878906 C 260.398438 685.992188 260.480469 687.152344 260.480469 688.308594 C 260.480469 699.1875 251.671875 707.996094 240.792969 707.996094 C 229.957031 707.996094 221.152344 699.1875 221.152344 688.308594 C 221.152344 677.472656 229.957031 668.664062 240.792969 668.664062 C 241.621094 668.664062 242.40625 668.707031 243.191406 668.789062 L 328.796875 583.183594 C 332.5625 579.421875 334.421875 574.542969 334.421875 569.621094 C 334.421875 564.699219 332.5625 559.820312 328.796875 556.054688 C 321.3125 548.570312 309.195312 548.570312 301.667969 556.054688 L 202.996094 654.769531 C 198.902344 658.863281 192.160156 658.699219 188.3125 654.355469 C 171.8125 635.828125 157.710938 614.988281 146.503906 592.820312 C 144.683594 589.222656 145.386719 584.839844 148.242188 581.984375 L 156.179688 574.085938 L 173.675781 556.59375 L 197.992188 532.234375 L 201.175781 529.09375 C 201.21875 529.050781 201.300781 528.96875 201.339844 528.925781 L 243.027344 487.242188 C 246.75 483.519531 248.609375 478.597656 248.609375 473.675781 C 248.609375 468.796875 246.75 463.875 243.027344 460.109375 C 235.5 452.625 223.382812 452.625 215.898438 460.109375 L 174.378906 501.632812 C 174.253906 501.757812 174.171875 501.839844 174.046875 501.964844 L 146.585938 529.421875 L 146.546875 529.464844 L 133.558594 542.449219 C 131.203125 544.808594 127.191406 543.730469 126.324219 540.546875 C 115.238281 499.605469 115.320312 455.808594 126.570312 413.917969 C 132.113281 393.15625 140.21875 373.347656 150.515625 355.070312 C 153.617188 349.527344 161.144531 348.496094 165.652344 353 L 230.496094 417.804688 L 257.046875 444.355469 C 260.769531 448.117188 262.878906 453.164062 262.878906 458.417969 L 262.878906 496.792969 C 262.878906 502.046875 260.808594 507.089844 257.085938 510.8125 L 223.054688 544.847656 C 215.566406 552.332031 215.566406 564.492188 223.054688 571.976562 C 223.054688 571.976562 236.078125 586.039062 250.183594 571.976562 L 295.175781 526.941406 C 298.648438 523.507812 300.511719 519.042969 300.757812 514.535156 C 301.046875 513.046875 301.214844 511.351562 301.214844 509.53125 L 301.214844 445.886719 C 301.214844 444.519531 301.089844 443.15625 300.800781 441.875 C 300.800781 436.953125 298.941406 432.03125 295.175781 428.269531 C 295.175781 428.269531 230.414062 363.464844 198.15625 331.125 C 197.785156 331.167969 197.453125 331.167969 197.082031 331.167969 C 186.246094 331.167969 177.4375 322.355469 177.4375 311.480469 C 177.4375 300.605469 186.246094 291.796875 197.082031 291.796875 C 207.957031 291.796875 216.765625 300.605469 216.765625 311.480469 C 216.765625 312.347656 216.726562 313.175781 216.601562 314.003906 L 245.136719 342.496094 L 274.539062 371.941406 C 276.152344 373.554688 277.0625 375.746094 277.0625 378.019531 L 277.0625 383.933594 C 277.105469 389.226562 279.210938 394.027344 282.6875 397.5 C 286.203125 401.015625 291.082031 403.164062 296.457031 403.125 C 307.042969 403 315.441406 394.066406 315.441406 383.4375 L 315.441406 371.777344 C 315.441406 370.910156 315.355469 370.039062 315.234375 369.171875 C 316.0625 363.421875 314.242188 357.386719 309.816406 352.960938 L 245.714844 288.859375 C 245.550781 288.902344 245.34375 288.902344 245.179688 288.902344 C 234.300781 288.902344 225.492188 280.09375 225.492188 269.214844 C 225.492188 258.339844 234.300781 249.574219 245.179688 249.574219 C 256.054688 249.574219 264.863281 258.339844 264.863281 269.214844 C 264.863281 270.996094 264.613281 272.691406 264.199219 274.304688 L 292.238281 302.339844 C 293.644531 303.746094 294.433594 305.648438 294.433594 307.636719 L 294.433594 309.867188 C 294.433594 315.160156 296.582031 319.960938 300.015625 323.433594 C 303.570312 326.949219 308.449219 329.097656 313.867188 329.015625 C 324.414062 328.890625 332.769531 319.917969 332.769531 309.371094 L 332.769531 297.253906 C 332.933594 292.128906 331.074219 286.917969 327.144531 283.027344 L 300.554688 256.394531 C 294.722656 250.566406 298.527344 240.597656 306.796875 240.144531 L 307.003906 240.144531 C 333.59375 238.738281 357.332031 247.421875 377.472656 265.992188 C 395.667969 282.699219 405.140625 301.761719 405.554688 322.6875 C 405.96875 341.464844 398.730469 357.675781 391.742188 368.882812 C 377.101562 367.308594 360.269531 370.703125 348.566406 373.84375 C 340.210938 376.121094 334.875 384.265625 336.074219 392.828125 L 336.117188 393.15625 C 336.65625 396.796875 338.515625 400.144531 341.328125 402.503906 L 346.375 406.679688 C 332.4375 415.820312 315.605469 436.332031 315.605469 482.195312 C 315.605469 527.726562 331.734375 550.554688 348.484375 561.636719 L 344.429688 565.03125 C 341.617188 567.386719 339.757812 570.695312 339.21875 574.335938 L 339.179688 574.664062 C 337.980469 583.265625 343.3125 591.375 351.667969 593.648438 C 364.695312 597.164062 384.089844 600.96875 399.722656 597.949219 C 408.902344 617.59375 409.316406 639.925781 400.175781 661.261719 "/><path class="m-oval" pathLength="1" d="M 405.039062 480.3125 C 406.078125 422.121094 372.445312 426.183594 372.445312 426.183594 L 361.386719 417.078125 C 343.429688 425.589844 330.347656 451.804688 330.347656 482.832031 C 330.347656 515.484375 344.835938 542.796875 364.246094 549.769531 L 374.773438 540.257812 C 374.773438 540.257812 403.875 545.496094 405.039062 480.3125 "/><path class="m-dee" pathLength="1" d="M 418.554688 387.875 C 405.609375 378.492188 383.507812 369.496094 351.726562 379.90625 L 351.507812 379.976562 C 342.378906 382.972656 340.742188 395.179688 348.753906 400.476562 C 358.484375 406.910156 368.429688 414.089844 374.714844 420.257812 C 383.847656 419.054688 389.035156 421.6875 392.324219 424.070312 C 406.09375 434.050781 413.300781 461.507812 413.300781 483.472656 C 413.300781 505.261719 405.609375 533.914062 391.359375 544.09375 C 388.164062 546.378906 383.546875 548.582031 375.550781 546.984375 C 370.15625 552.488281 361.613281 558.890625 352.800781 564.882812 C 344.015625 570.855469 345.777344 584.371094 355.820312 587.832031 C 355.894531 587.859375 355.964844 587.882812 356.039062 587.90625 C 384.464844 597.648438 405.066406 589.242188 417.34375 580.46875 C 447.355469 559.035156 458.003906 514.820312 458.003906 483.472656 C 458.003906 451.078125 447.640625 408.953125 418.554688 387.875 "/><path class="flow f1" pathLength="1" d="M 400.175781 661.261719 C 384.875 697.035156 346.953125 720.898438 305.679688 720.898438 L 304.605469 720.898438 C 301.542969 720.855469 298.441406 720.648438 295.300781 720.277344 C 289.386719 719.574219 286.945312 712.296875 291.121094 708.117188 L 358.699219 640.585938 C 362.417969 636.824219 364.320312 631.941406 364.320312 627.019531 C 364.320312 622.101562 362.417969 617.21875 358.699219 613.457031 C 351.210938 605.972656 339.054688 605.972656 331.570312 613.457031 L 260.148438 684.878906 C 260.398438 685.992188 260.480469 687.152344 260.480469 688.308594 C 260.480469 699.1875 251.671875 707.996094 240.792969 707.996094 C 229.957031 707.996094 221.152344 699.1875 221.152344 688.308594 C 221.152344 677.472656 229.957031 668.664062 240.792969 668.664062 C 241.621094 668.664062 242.40625 668.707031 243.191406 668.789062 L 328.796875 583.183594 C 332.5625 579.421875 334.421875 574.542969 334.421875 569.621094 C 334.421875 564.699219 332.5625 559.820312 328.796875 556.054688 C 321.3125 548.570312 309.195312 548.570312 301.667969 556.054688 L 202.996094 654.769531 C 198.902344 658.863281 192.160156 658.699219 188.3125 654.355469 C 171.8125 635.828125 157.710938 614.988281 146.503906 592.820312 C 144.683594 589.222656 145.386719 584.839844 148.242188 581.984375 L 156.179688 574.085938 L 173.675781 556.59375 L 197.992188 532.234375 L 201.175781 529.09375 C 201.21875 529.050781 201.300781 528.96875 201.339844 528.925781 L 243.027344 487.242188 C 246.75 483.519531 248.609375 478.597656 248.609375 473.675781 C 248.609375 468.796875 246.75 463.875 243.027344 460.109375 C 235.5 452.625 223.382812 452.625 215.898438 460.109375 L 174.378906 501.632812 C 174.253906 501.757812 174.171875 501.839844 174.046875 501.964844 L 146.585938 529.421875 L 146.546875 529.464844 L 133.558594 542.449219 C 131.203125 544.808594 127.191406 543.730469 126.324219 540.546875 C 115.238281 499.605469 115.320312 455.808594 126.570312 413.917969 C 132.113281 393.15625 140.21875 373.347656 150.515625 355.070312 C 153.617188 349.527344 161.144531 348.496094 165.652344 353 L 230.496094 417.804688 L 257.046875 444.355469 C 260.769531 448.117188 262.878906 453.164062 262.878906 458.417969 L 262.878906 496.792969 C 262.878906 502.046875 260.808594 507.089844 257.085938 510.8125 L 223.054688 544.847656 C 215.566406 552.332031 215.566406 564.492188 223.054688 571.976562 C 223.054688 571.976562 236.078125 586.039062 250.183594 571.976562 L 295.175781 526.941406 C 298.648438 523.507812 300.511719 519.042969 300.757812 514.535156 C 301.046875 513.046875 301.214844 511.351562 301.214844 509.53125 L 301.214844 445.886719 C 301.214844 444.519531 301.089844 443.15625 300.800781 441.875 C 300.800781 436.953125 298.941406 432.03125 295.175781 428.269531 C 295.175781 428.269531 230.414062 363.464844 198.15625 331.125 C 197.785156 331.167969 197.453125 331.167969 197.082031 331.167969 C 186.246094 331.167969 177.4375 322.355469 177.4375 311.480469 C 177.4375 300.605469 186.246094 291.796875 197.082031 291.796875 C 207.957031 291.796875 216.765625 300.605469 216.765625 311.480469 C 216.765625 312.347656 216.726562 313.175781 216.601562 314.003906 L 245.136719 342.496094 L 274.539062 371.941406 C 276.152344 373.554688 277.0625 375.746094 277.0625 378.019531 L 277.0625 383.933594 C 277.105469 389.226562 279.210938 394.027344 282.6875 397.5 C 286.203125 401.015625 291.082031 403.164062 296.457031 403.125 C 307.042969 403 315.441406 394.066406 315.441406 383.4375 L 315.441406 371.777344 C 315.441406 370.910156 315.355469 370.039062 315.234375 369.171875 C 316.0625 363.421875 314.242188 357.386719 309.816406 352.960938 L 245.714844 288.859375 C 245.550781 288.902344 245.34375 288.902344 245.179688 288.902344 C 234.300781 288.902344 225.492188 280.09375 225.492188 269.214844 C 225.492188 258.339844 234.300781 249.574219 245.179688 249.574219 C 256.054688 249.574219 264.863281 258.339844 264.863281 269.214844 C 264.863281 270.996094 264.613281 272.691406 264.199219 274.304688 L 292.238281 302.339844 C 293.644531 303.746094 294.433594 305.648438 294.433594 307.636719 L 294.433594 309.867188 C 294.433594 315.160156 296.582031 319.960938 300.015625 323.433594 C 303.570312 326.949219 308.449219 329.097656 313.867188 329.015625 C 324.414062 328.890625 332.769531 319.917969 332.769531 309.371094 L 332.769531 297.253906 C 332.933594 292.128906 331.074219 286.917969 327.144531 283.027344 L 300.554688 256.394531 C 294.722656 250.566406 298.527344 240.597656 306.796875 240.144531 L 307.003906 240.144531 C 333.59375 238.738281 357.332031 247.421875 377.472656 265.992188 C 395.667969 282.699219 405.140625 301.761719 405.554688 322.6875 C 405.96875 341.464844 398.730469 357.675781 391.742188 368.882812 C 377.101562 367.308594 360.269531 370.703125 348.566406 373.84375 C 340.210938 376.121094 334.875 384.265625 336.074219 392.828125 L 336.117188 393.15625 C 336.65625 396.796875 338.515625 400.144531 341.328125 402.503906 L 346.375 406.679688 C 332.4375 415.820312 315.605469 436.332031 315.605469 482.195312 C 315.605469 527.726562 331.734375 550.554688 348.484375 561.636719 L 344.429688 565.03125 C 341.617188 567.386719 339.757812 570.695312 339.21875 574.335938 L 339.179688 574.664062 C 337.980469 583.265625 343.3125 591.375 351.667969 593.648438 C 364.695312 597.164062 384.089844 600.96875 399.722656 597.949219 C 408.902344 617.59375 409.316406 639.925781 400.175781 661.261719 "/><path class="flow f2" pathLength="1" d="M 400.175781 661.261719 C 384.875 697.035156 346.953125 720.898438 305.679688 720.898438 L 304.605469 720.898438 C 301.542969 720.855469 298.441406 720.648438 295.300781 720.277344 C 289.386719 719.574219 286.945312 712.296875 291.121094 708.117188 L 358.699219 640.585938 C 362.417969 636.824219 364.320312 631.941406 364.320312 627.019531 C 364.320312 622.101562 362.417969 617.21875 358.699219 613.457031 C 351.210938 605.972656 339.054688 605.972656 331.570312 613.457031 L 260.148438 684.878906 C 260.398438 685.992188 260.480469 687.152344 260.480469 688.308594 C 260.480469 699.1875 251.671875 707.996094 240.792969 707.996094 C 229.957031 707.996094 221.152344 699.1875 221.152344 688.308594 C 221.152344 677.472656 229.957031 668.664062 240.792969 668.664062 C 241.621094 668.664062 242.40625 668.707031 243.191406 668.789062 L 328.796875 583.183594 C 332.5625 579.421875 334.421875 574.542969 334.421875 569.621094 C 334.421875 564.699219 332.5625 559.820312 328.796875 556.054688 C 321.3125 548.570312 309.195312 548.570312 301.667969 556.054688 L 202.996094 654.769531 C 198.902344 658.863281 192.160156 658.699219 188.3125 654.355469 C 171.8125 635.828125 157.710938 614.988281 146.503906 592.820312 C 144.683594 589.222656 145.386719 584.839844 148.242188 581.984375 L 156.179688 574.085938 L 173.675781 556.59375 L 197.992188 532.234375 L 201.175781 529.09375 C 201.21875 529.050781 201.300781 528.96875 201.339844 528.925781 L 243.027344 487.242188 C 246.75 483.519531 248.609375 478.597656 248.609375 473.675781 C 248.609375 468.796875 246.75 463.875 243.027344 460.109375 C 235.5 452.625 223.382812 452.625 215.898438 460.109375 L 174.378906 501.632812 C 174.253906 501.757812 174.171875 501.839844 174.046875 501.964844 L 146.585938 529.421875 L 146.546875 529.464844 L 133.558594 542.449219 C 131.203125 544.808594 127.191406 543.730469 126.324219 540.546875 C 115.238281 499.605469 115.320312 455.808594 126.570312 413.917969 C 132.113281 393.15625 140.21875 373.347656 150.515625 355.070312 C 153.617188 349.527344 161.144531 348.496094 165.652344 353 L 230.496094 417.804688 L 257.046875 444.355469 C 260.769531 448.117188 262.878906 453.164062 262.878906 458.417969 L 262.878906 496.792969 C 262.878906 502.046875 260.808594 507.089844 257.085938 510.8125 L 223.054688 544.847656 C 215.566406 552.332031 215.566406 564.492188 223.054688 571.976562 C 223.054688 571.976562 236.078125 586.039062 250.183594 571.976562 L 295.175781 526.941406 C 298.648438 523.507812 300.511719 519.042969 300.757812 514.535156 C 301.046875 513.046875 301.214844 511.351562 301.214844 509.53125 L 301.214844 445.886719 C 301.214844 444.519531 301.089844 443.15625 300.800781 441.875 C 300.800781 436.953125 298.941406 432.03125 295.175781 428.269531 C 295.175781 428.269531 230.414062 363.464844 198.15625 331.125 C 197.785156 331.167969 197.453125 331.167969 197.082031 331.167969 C 186.246094 331.167969 177.4375 322.355469 177.4375 311.480469 C 177.4375 300.605469 186.246094 291.796875 197.082031 291.796875 C 207.957031 291.796875 216.765625 300.605469 216.765625 311.480469 C 216.765625 312.347656 216.726562 313.175781 216.601562 314.003906 L 245.136719 342.496094 L 274.539062 371.941406 C 276.152344 373.554688 277.0625 375.746094 277.0625 378.019531 L 277.0625 383.933594 C 277.105469 389.226562 279.210938 394.027344 282.6875 397.5 C 286.203125 401.015625 291.082031 403.164062 296.457031 403.125 C 307.042969 403 315.441406 394.066406 315.441406 383.4375 L 315.441406 371.777344 C 315.441406 370.910156 315.355469 370.039062 315.234375 369.171875 C 316.0625 363.421875 314.242188 357.386719 309.816406 352.960938 L 245.714844 288.859375 C 245.550781 288.902344 245.34375 288.902344 245.179688 288.902344 C 234.300781 288.902344 225.492188 280.09375 225.492188 269.214844 C 225.492188 258.339844 234.300781 249.574219 245.179688 249.574219 C 256.054688 249.574219 264.863281 258.339844 264.863281 269.214844 C 264.863281 270.996094 264.613281 272.691406 264.199219 274.304688 L 292.238281 302.339844 C 293.644531 303.746094 294.433594 305.648438 294.433594 307.636719 L 294.433594 309.867188 C 294.433594 315.160156 296.582031 319.960938 300.015625 323.433594 C 303.570312 326.949219 308.449219 329.097656 313.867188 329.015625 C 324.414062 328.890625 332.769531 319.917969 332.769531 309.371094 L 332.769531 297.253906 C 332.933594 292.128906 331.074219 286.917969 327.144531 283.027344 L 300.554688 256.394531 C 294.722656 250.566406 298.527344 240.597656 306.796875 240.144531 L 307.003906 240.144531 C 333.59375 238.738281 357.332031 247.421875 377.472656 265.992188 C 395.667969 282.699219 405.140625 301.761719 405.554688 322.6875 C 405.96875 341.464844 398.730469 357.675781 391.742188 368.882812 C 377.101562 367.308594 360.269531 370.703125 348.566406 373.84375 C 340.210938 376.121094 334.875 384.265625 336.074219 392.828125 L 336.117188 393.15625 C 336.65625 396.796875 338.515625 400.144531 341.328125 402.503906 L 346.375 406.679688 C 332.4375 415.820312 315.605469 436.332031 315.605469 482.195312 C 315.605469 527.726562 331.734375 550.554688 348.484375 561.636719 L 344.429688 565.03125 C 341.617188 567.386719 339.757812 570.695312 339.21875 574.335938 L 339.179688 574.664062 C 337.980469 583.265625 343.3125 591.375 351.667969 593.648438 C 364.695312 597.164062 384.089844 600.96875 399.722656 597.949219 C 408.902344 617.59375 409.316406 639.925781 400.175781 661.261719 "/><path class="flow f3" pathLength="1" d="M 405.039062 480.3125 C 406.078125 422.121094 372.445312 426.183594 372.445312 426.183594 L 361.386719 417.078125 C 343.429688 425.589844 330.347656 451.804688 330.347656 482.832031 C 330.347656 515.484375 344.835938 542.796875 364.246094 549.769531 L 374.773438 540.257812 C 374.773438 540.257812 403.875 545.496094 405.039062 480.3125 "/><path class="flow f4" pathLength="1" d="M 418.554688 387.875 C 405.609375 378.492188 383.507812 369.496094 351.726562 379.90625 L 351.507812 379.976562 C 342.378906 382.972656 340.742188 395.179688 348.753906 400.476562 C 358.484375 406.910156 368.429688 414.089844 374.714844 420.257812 C 383.847656 419.054688 389.035156 421.6875 392.324219 424.070312 C 406.09375 434.050781 413.300781 461.507812 413.300781 483.472656 C 413.300781 505.261719 405.609375 533.914062 391.359375 544.09375 C 388.164062 546.378906 383.546875 548.582031 375.550781 546.984375 C 370.15625 552.488281 361.613281 558.890625 352.800781 564.882812 C 344.015625 570.855469 345.777344 584.371094 355.820312 587.832031 C 355.894531 587.859375 355.964844 587.882812 356.039062 587.90625 C 384.464844 597.648438 405.066406 589.242188 417.34375 580.46875 C 447.355469 559.035156 458.003906 514.820312 458.003906 483.472656 C 458.003906 451.078125 447.640625 408.953125 418.554688 387.875 "/><path class="m-dot" d="M 216.769531 474.515625 C 216.769531 480.917969 221.960938 486.109375 228.363281 486.109375 C 234.769531 486.109375 239.960938 480.917969 239.960938 474.515625 C 239.960938 468.109375 234.769531 462.917969 228.363281 462.917969 C 221.960938 462.917969 216.769531 468.109375 216.769531 474.515625 "/></svg></div>
-      <div class="phone p1" data-speed="-0.04"><img src="images/hasta-1.webp" alt=""></div>
-      <div class="phone p2" data-speed="0.05"><img src="images/hekim-1.webp" alt=""></div>
+      <div class="phone p1" data-speed="-0.04"><img src="images/tas-hasta-ana.webp" alt=""></div>
+      <div class="phone p2" data-speed="0.05"><img src="images/prostat-hekim-hastalarim.webp" alt=""></div>
     </div>
   </div>
 </section>
@@ -402,24 +432,24 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   <div class="wrap">
     <div class="head rv">
       <h2>Üç adımda düzenli takip</h2>
-      <p>Taş hastalarının takibi bugün çoğunlukla telefon görüşmeleri ve mesajlaşma uygulamaları üzerinden yürüyor, bilgiler dağınık kalıyor. Endo-Track AI bu süreci tek bir düzende topluyor.</p>
+      <p>Ürolojik hastaların takibi bugün çoğunlukla telefon görüşmeleri ve mesajlaşma uygulamaları üzerinden yürüyor, bilgiler dağınık kalıyor. Üroloji Doktorum bu süreci tek bir düzende topluyor.</p>
     </div>
     <div class="steps-wrap" style="position:relative">
     <ol class="steps" id="steps">
       <li class="step rv" data-n="1">
         <span class="who">Hekim</span>
         <h3>Hastayı sisteme ekler</h3>
-        <p>Taşın boyutu, yeri, hidronefroz derecesi ve stent bilgisi kaydedilir. Hastaya özel giriş kodu otomatik olarak oluşturulur.</p>
+        <p>Taş hastasında taşın boyutu, yeri, hidronefroz ve stent bilgisi; prostat hastasında PSA, MR ve biyopsi sonuçları kaydedilir. Hastanın hesabı otomatik olarak oluşturulur.</p>
       </li>
       <li class="step rv" data-n="2">
         <span class="who">Hasta</span>
-        <h3>Günlük kayıtlarını girer</h3>
-        <p>Sıvı tüketimi, ağrı düzeyi, idrar miktarı ve rengi, ateş ve ilaç kullanımı birkaç dokunuşla kaydedilir. Günlük su hedefi ve ilerleme ekranda takip edilir.</p>
+        <h3>Kendi verisini takip eder</h3>
+        <p>Taş hastası sıvı tüketimini, ağrı düzeyini, idrar, ateş ve ilaç bilgilerini birkaç dokunuşla kaydeder. Prostat hastası son PSA, MR ve biyopsi sonuçlarını ve PSA seyrini kendi ekranında görür.</p>
       </li>
       <li class="step rv" data-n="3">
         <span class="who">Hekim</span>
         <h3>Öncelikli hastayı görür</h3>
-        <p>Sistem hastaları kritik ve yüksek riskli olarak sınıflandırır. Hekim hasta detayından not ekler, hastaya mesaj gönderir veya PDF rapor alır.</p>
+        <p>Dikkat gerektiren hastalar ayrı bir listede toplanır. Hekim hasta detayından not ekler, hastaya mesaj gönderir veya PDF rapor alır.</p>
       </li>
     </ol>
     <span class="rail" id="rail"></span>
@@ -430,12 +460,12 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 <section class="block tour" id="uygulama">
   <div class="wrap tour-head">
     <div class="head rv">
-      <h2>Hasta ve hekim için ayrı arayüzler</h2>
-      <p>Aynı veri, iki farklı ihtiyaca göre düzenlenmiş iki uygulamada.</p>
+      <h2>İki modül, tek platform</h2>
+      <p>Her modülde hasta uygulaması ve hekim paneli aynı veri üzerinde birlikte çalışır.</p>
     </div>
-    <div class="seg rv" role="tablist" aria-label="Arayüz seçimi">
-      <button role="tab" aria-selected="true" data-set="hasta">Hasta uygulaması</button>
-      <button role="tab" aria-selected="false" data-set="hekim">Hekim paneli</button>
+    <div class="seg rv" role="tablist" aria-label="Modül seçimi">
+      <button role="tab" aria-selected="true" data-set="tas">Taş hastalığı</button>
+      <button role="tab" aria-selected="false" data-set="prostat">Prostat</button>
     </div>
   </div>
   <div class="strip" id="strip" tabindex="0" aria-label="Uygulama ekranları"></div>
@@ -451,8 +481,8 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
 <section class="block" id="ozellikler">
   <div class="wrap">
     <div class="head rv">
-      <h2>Taş takibi için tasarlandı</h2>
-      <p>Genel amaçlı sağlık uygulamalarının aksine, Endo-Track AI taş hastalığında önemli olan verilere odaklanır.</p>
+      <h2>Taş hastalığı modülü</h2>
+      <p>Böbrek ve üreter taşı hastalarının günlük takibinde önemli olan verilere odaklanır.</p>
     </div>
     <div class="duo">
       <div class="panel p-hasta rv">
@@ -503,6 +533,52 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
   </div>
 </section>
 
+<section class="block prostate" id="prostat">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Prostat modülü</h2>
+      <p>PSA, MR ve biyopsi sonuçları hekimin ve hastanın ekranında birlikte. Hekim için kılavuz temelli risk hesaplayıcı.</p>
+    </div>
+    <div class="duo">
+      <div class="panel p-hasta rv">
+        <h3>Hasta ve hekim birlikte izler</h3>
+        <div class="item">
+          <div class="it"><b>PSA seyri</b><span>Tüm ölçümler tarih sırasıyla</span></div>
+          <div class="viz"><svg class="spark" viewBox="0 0 150 44" aria-hidden="true"><polyline class="spark-line" pathLength="1" points="4,38 40,33 76,26 112,17 146,5"/><circle cx="146" cy="5" r="3.2"/></svg><small>4,2 → 11,4 ng/mL</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Son MR</b><span>PI-RADS skoru ve tarihi</span></div>
+          <div class="viz"><div class="pirads"><i></i><i></i><i></i><i class="on"></i><i></i></div><small>PI-RADS 4</small></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Biyopsi</b><span>Sonuç ve ISUP derecesi</span></div>
+          <div class="viz"><div class="chips"><span>Yapıldı</span><span class="ok">ISUP 2</span></div></div>
+        </div>
+        <div class="item">
+          <div class="it"><b>Hekim mesajı</b><span>Kontrol ve randevu yönlendirmesi</span></div>
+          <div class="viz"><div class="msg">Kontrol için 2 hafta içinde randevu alınız.</div></div>
+        </div>
+      </div>
+      <div class="panel p-hekim rv">
+        <h3>Risk hesaplayıcı</h3>
+        <p class="calc-note">EAU kılavuzuna dayalı, PI-RADS, PSA ve prostat hacminden hesaplanır.</p>
+        <div class="calc-in">
+          <div><small>PI-RADS</small><b>3</b></div>
+          <div><small>PSA</small><b>6,5<em> ng/mL</em></b></div>
+          <div><small>Hacim</small><b>45<em> mL</em></b></div>
+        </div>
+        <div class="calc-out">
+          <div class="ring-viz"><svg class="ring big" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="val" cx="22" cy="22" r="18" style="--o:98.4"/></svg><b>%13</b></div>
+          <div class="calc-res">
+            <span>Klinik olarak önemli prostat kanseri olasılığı</span>
+            <div class="chips"><span class="high">Orta-düşük risk</span><span>PSA-D 0,144</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="ekip" style="background:var(--card);border-top:1px solid var(--line)">
   <div class="wrap">
     <div class="head rv">
@@ -546,7 +622,7 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
         <div><h3>Kenan Akınay</h3><span class="role">Full-stack geliştirici</span></div>
       </div>
     </div>
-    <p class="devs-note rv">Endo-Track AI'ın Android ve web uygulamaları, sunucu altyapısı ve veritabanı yazılım ekibimiz tarafından uçtan uca geliştiriliyor.</p>
+    <p class="devs-note rv">Üroloji Doktorum'un Android ve web uygulamaları, sunucu altyapısı ve veritabanı yazılım ekibimiz tarafından uçtan uca geliştiriliyor.</p>
   </div>
 </section>
 
@@ -555,7 +631,7 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
     <div>
       <div class="head rv">
         <h2>Görüşelim</h2>
-        <p>Endo-Track AI'ı kliniğinizde veya hastanenizde kullanmak, ürünü yakından görmek ya da sorularınızı iletmek için bize yazın. En kısa sürede dönüş yapıyoruz.</p>
+        <p>Üroloji Doktorum'u kliniğinizde veya hastanenizde kullanmak, ürünü yakından görmek ya da sorularınızı iletmek için bize yazın. En kısa sürede dönüş yapıyoruz.</p>
       </div>
       <ul class="info rv">
         <li><small>E-posta</small><a href="mailto:info@endoroboticsai.com">info@endoroboticsai.com</a></li>
@@ -641,27 +717,31 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
     new IntersectionObserver(function(e){ hero.classList.toggle('off', !e[0].isIntersecting); }).observe(hero);})();
   // gallery
   var data = {
-    hasta: [
-      ['Ana sayfa','Günün özeti, su serisi, hekim mesajları ve taş bilgileri.','images/hasta-1.webp'],
-      ['Veri girişi','Sıvı, ağrı, idrar, ateş ve ilaç kaydı tek ekranda.','images/hasta-2.webp'],
-      ['Grafikler','Su ve ağrı seyri, haftalık ortalamalarla birlikte.','images/hasta-3.webp'],
-      ['Profil','Hesap ayarları ve en yakın sağlık kuruluşuna yol tarifi.','images/hasta-4.webp']
+    tas: [
+      ['Hekim','Hastalarım','Tüm hastalar taş boyutu, hidronefroz ve risk durumuyla.','images/tas-hekim-hastalarim.webp'],
+      ['Hekim','Uyarılar','Dikkat gerektiren hastalar ayrı bir listede.','images/tas-hekim-uyarilar.webp'],
+      ['Hekim','Hasta detayı','Klinik bilgiler, grafikler, kayıtlar ve PDF rapor.','images/tas-hekim-detay.webp'],
+      ['Hekim','Yeni hasta','Hasta kimliği, taş ve stent bulguları tek formda.','images/tas-hekim-yeni.webp'],
+      ['Hasta','Ana sayfa','Gün serisi, hekim mesajı ve taş bilgileri.','images/tas-hasta-ana.webp'],
+      ['Hasta','Veri girişi','Sıvı, ağrı, idrar, ateş ve ilaç kaydı tek ekranda.','images/tas-hasta-veri.webp'],
+      ['Hasta','Grafikler','Su ve ağrı seyri 7 gün, 30 gün ve 3 ay görünümünde.','images/tas-hasta-grafik.webp']
     ],
-    hekim: [
-      ['Hastalarım','Tüm hastalar taş boyutu ve hidronefroz derecesiyle.','images/hekim-1.webp'],
-      ['Uyarılar','Kritik ve yüksek riskli hastalar ayrı bir listede.','images/hekim-2.webp'],
-      ['Yeni hasta','Hasta ve taş bilgileri, ilk giriş kodu.','images/hekim-3.webp'],
-      ['Profil','Toplu Excel raporu ve uygulama ayarları.','images/hekim-4.webp'],
-      ['Hasta detayı','Klinik bilgiler, hekim notu, mesaj ve PDF rapor.','images/hekim-5.webp']
+    prostat: [
+      ['Hekim','Hastalarım','Hesap durumu ve yaşıyla hasta listesi.','images/prostat-hekim-hastalarim.webp'],
+      ['Hekim','Hasta detayı','PSA, MR ve biyopsi sonuçları, hekim notu.','images/prostat-hekim-detay.webp'],
+      ['Hasta','Ana sayfa','Son PSA, MR, biyopsi ve hekim mesajı.','images/prostat-hasta-ana.webp'],
+      ['Hasta','PSA geçmişi','PSA seyri ve geçmiş değerler.','images/prostat-hasta-psa.webp'],
+      ['Hekim','Risk hesaplayıcı','PI-RADS, PSA ve prostat hacmi girilir.','images/risk-giris.webp'],
+      ['Hekim','Risk sonucu','Klinik olarak önemli kanser olasılığı ve PSA yoğunluğu.','images/risk-sonuc.webp']
     ]
   };
-  Object.keys(data).forEach(function(k){ data[k].forEach(function(d){ var i=new Image(); i.src=d[2]; }); });
+  Object.keys(data).forEach(function(k){ data[k].forEach(function(d){ var i=new Image(); i.src=d[3]; }); });
   var strip = document.getElementById('strip'), thumb = document.getElementById('thumb');
   var prev = document.getElementById('prev'), next = document.getElementById('next'), ctl = document.querySelector('.strip-ctl');
   function render(set){
     strip.dataset.set = set;
     strip.innerHTML = data[set].map(function(d){
-      return '<figure class="shot"><div class="frame"><img src="'+d[2]+'" alt="'+d[0]+' ekranı" draggable="false"></div><figcaption><b>'+d[0]+'</b><span>'+d[1]+'</span></figcaption></figure>';
+      return '<figure class="shot"><div class="frame"><img src="'+d[3]+'" alt="'+d[0]+': '+d[1]+' ekranı" draggable="false" loading="lazy"></div><figcaption><em class="role-tag '+(d[0]==='Hekim'?'rt-hekim':'rt-hasta')+'">'+d[0]+'</em><b>'+d[1]+'</b><span>'+d[2]+'</span></figcaption></figure>';
     }).join('');
     strip.scrollLeft = 0; sync();
   }
@@ -694,7 +774,7 @@ footer{background:#0A1524;color:#8E99A8;font-size:13px;padding:30px 0}
       setTimeout(function(){ render(b.dataset.set); strip.classList.remove('fade'); }, 250);
     });
   });
-  render('hasta');
+  render('tas');
 
   // form
   var form = document.getElementById('form');
